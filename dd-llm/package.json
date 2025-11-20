@@ -1,0 +1,28 @@
+{
+  "name": "dd-llm-chat-app",
+  "version": "1.0.0",
+  "description": "Basic LLM chat app with Datadog LLM Observability",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "NODE_OPTIONS='--import ./load-env.js --import dd-trace/initialize.mjs' node app.js",
+    "dev": "NODE_OPTIONS='--import ./load-env.js --import dd-trace/initialize.mjs' node app.js"
+  },
+  "keywords": [
+    "llm",
+    "chat",
+    "datadog",
+    "observability"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dd-trace": "^5.0.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^11.0.0"
+  }
+}
